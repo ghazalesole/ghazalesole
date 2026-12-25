@@ -4,7 +4,7 @@
 
 I’m pursuing an M.S. in Business Analytics and Information Management at **Purdue University’s Mitch Daniels School of Business** (expected December 2027). I’m seeking a **Summer 2027 internship** in business intelligence, business analytics or customer insights.
 
-I spent two years in sales analytics at **OmranBeton**, a concrete manufacturer. I used SQL to validate purchase records, built weekly Excel dashboards for the sales manager and combined seasonal trends with linear regression to forecast demand for concrete joists and cement blocks.
+I worked for two years as a **Junior Business Analyst** at **OmranBeton**, a concrete manufacturer. I used SQL to validate purchase records, built weekly Excel dashboards for the sales manager and combined seasonal trends with linear regression to forecast demand for concrete joists and cement blocks.
 
 [Explore my portfolio](https://ghazalesole.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/ghazale-s/)
 
